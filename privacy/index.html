@@ -3,13 +3,13 @@
 <title>JoTrip Privacy Policy</title><link rel="stylesheet" href="/style.css"></head>
 <body><main>
 <h1>JoTrip Privacy Policy</h1>
-<p class="muted">Effective date: 13 December 2026</p>
+<p class="muted">Effective date: 23 December 2026</p>
 
 <p>JoTrip is a trip planner for small groups, ("JoTrip", "we"). This policy explains what JoTrip collects, why, where it goes and how to delete it. JoTrip has no ads, does not sell your data and does not track you across other apps or websites.</p>
 
 <h2>What we collect</h2>
 <ul>
-<li><strong>Account details.</strong> When you sign in with Apple (or Google, if offered), we receive your email address (which may be an Apple private relay address) and, if you share it, your name. We store a display name, an optional profile photo and your home currency.</li>
+<li><strong>Account details.</strong> When you sign in with Apple or Google, we receive your email address (which may be an Apple private relay address) and, if you share it, your name. We store a display name, an optional profile photo and your home currency.</li>
 <li><strong>Trip content you add.</strong> Trips, days, places, notes, flights, stays, expenses and settlements, votes, comments, tasks, packing items and the documents you share with a trip. Other members of that trip can see what you add, according to the sharing choice you make.</li>
 <li><strong>Invites and friends.</strong> Invite codes you create or redeem, and your friends list in JoTrip.</li>
 <li><strong>Crash reports.</strong> If the app crashes or hits an error, a report goes to our crash reporting service. It includes the device model, iOS and app version, the error, and a short log of recent app events with personal values removed. It is tagged with your account's random ID, never your email. We don't send your IP address, screenshots or what was on screen.</li>
@@ -19,7 +19,7 @@
 
 <h2>What stays on your phone</h2>
 <ul>
-<li><strong>Your location.</strong> JoTrip asks for location only when you tap "My location" in Nearby picks. The point is rounded to about 100 metres, used once to find places nearby, and not stored by us.</li>
+<li><strong>Your location.</strong> JoTrip asks for location only when you tap "My location" in Nearby picks, or when you turn on "AI uses my location" in Account. For Nearby picks the point is rounded to about 100 metres and used once to find places nearby. For AI features it is used only while a trip is under way, rounded to about 1 km, and turned into a distance from your stay before anything reaches the AI service. We don't store your location.</li>
 <li><strong>"Only me" documents</strong>, such as passports and IDs, never leave your phone. With the private vault on, they are encrypted on the phone with a key held in the Secure Enclave and opened with Face ID or your passcode.</li>
 <li><strong>Document scans</strong> and the expiry dates read from them are processed on the phone.</li>
 <li><strong>Booking confirmations</strong> you import are read on the phone by Apple's on-device model where available. Longer ones may be sent to our server for AI reading (see below) and are not stored.</li>
@@ -33,10 +33,10 @@
 <tr><td>Supabase (database, sign-in, file storage, server functions), hosted in the Oceania region</td><td>Your account, trip content, shared documents and photos</td><td>To store and protect your data</td></tr>
 <tr><td>PowerSync, hosted in the United States</td><td>Copies of the trip data you are allowed to see</td><td>To keep your phone in sync, including offline</td></tr>
 <tr><td>Google Maps Platform</td><td>Map views, place searches, and your rounded location when you choose "My location"</td><td>Maps, place details and nearby places. Google's privacy policy applies to the map in the app.</td></tr>
-<tr><td>Anthropic (Claude)</td><td>The text of your AI request, the names (not coordinates) of places on your trip, and Google place results. For booking import, the confirmation text.</td><td>AI suggestions. We do not store the requests. Anthropic does not use this data to train its models.</td></tr>
+<tr><td>Anthropic (Claude)</td><td>Only after you allow AI features in the app (Account &gt; AI features). The text of your AI request or question, and the trip details the answer needs: dates, cities, places on the plan, flights and stays, and Google place results for them. If "AI uses my location" is on, how far you are from your stay (never your coordinates). For booking import, the confirmation text. Never your email address or your "Only me" documents.</td><td>AI features (Ask AI, Plan with AI, AI picks, Good to know, What's on, Find the menu, booking import). Some of them let Claude search the web for current information. We do not store your questions; an Ask AI answer may be kept for 24 hours so the same question on an unchanged trip gets the same answer. Anthropic does not use this data to train its models.</td></tr>
 <tr><td>AeroDataBox</td><td>Flight number and date</td><td>Flight times, terminals and changes</td></tr>
 <tr><td>Apple</td><td>Sign in with Apple; push tokens (APNs); your trip destination's coordinates for weather (WeatherKit)</td><td>Sign-in, notifications, weather</td></tr>
-<tr><td>Google Sign-In (if offered)</td><td>Your Google sign-in</td><td>Sign-in</td></tr>
+<tr><td>Google Sign-In</td><td>Your Google sign-in</td><td>Sign-in</td></tr>
 <tr><td>Sentry</td><td>Crash reports as described above</td><td>Fixing bugs</td></tr>
 </table>
 
@@ -53,7 +53,7 @@
 <p>In the app: Your trips &gt; Account &gt; Delete account. We erase your name, photo, email, friends, private notes, devices, invites and usage records, and revoke Sign in with Apple. Trips nobody else is in are deleted with their files. What you shared with a group (expenses, plans, votes, files) stays with that trip so the group's records still add up, shown as "Deleted account". Trip ownership passes to the next member.</p>
 
 <h2>Your choices and rights</h2>
-<p>You can view and edit your content in the app at any time, turn off location, camera, Face ID and notification access in iOS Settings, and delete your account. To ask for a copy of your data or for any privacy question, contact us at <a href="mailto:torresbj@torresbj.com">torresbj@torresbj.com</a>.</p>
+<p>You can view and edit your content in the app at any time, turn AI features off in Account &gt; AI features, turn off location, camera, Face ID and notification access in iOS Settings, and delete your account. To ask for a copy of your data or for any privacy question, contact us at <a href="mailto:torresbj@torresbj.com">torresbj@torresbj.com</a>.</p>
 
 <h2>Security</h2>
 <p>Data is sent over encrypted connections. Our database only lets each person read the trips they belong to, and shared documents open through links that expire after 10 minutes.</p>
@@ -62,7 +62,7 @@
 <p>JoTrip is not directed at children under 13, and we don't knowingly collect their data. If you believe a child has an account, contact us and we will delete it.</p>
 
 <h2>Changes</h2>
-<p>We will update this page and its effective date when our practices change, and tell beta testers in the app or by email about significant changes.</p>
+<p>We will update this page and its effective date when our practices change, and tell people using JoTrip in the app or by email about significant changes.</p>
 
 <h2>Contact</h2>
 <p>Email: <a href="mailto:torresbj@torresbj.com">torresbj@torresbj.com</a></p>
