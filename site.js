@@ -1,4 +1,4 @@
-// Sample vote, sample settle-up, and the Open app button.
+// Sample vote, sample settle-up, and the Open web version button.
 {
   const $ = (id) => document.getElementById(id);
 

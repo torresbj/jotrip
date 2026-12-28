@@ -148,7 +148,7 @@ details p{padding:0 0 24px;max-width:42em}.faq .w{display:grid;grid-template-col
 .end{display:block;min-height:0;padding:20px 0 0 56px}.end .say{padding:0}.end svg{display:none}.bp{grid-template-columns:minmax(0,1fr)}.bp-a{border-right:0;border-bottom:3px dashed var(--line)}.bp-a,.bp-b{padding:28px 24px}
 .flaps{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.stop .ph{--z:min(.72,.7)}.ph{--z:.78}.up,.pts{padding-inline:20px}.try{padding-inline:20px}.rows{padding-inline:20px}.flaps li,.rows div{grid-template-columns:minmax(0,1fr);gap:2px}.top .w{gap:12px}}
-@media(max-width:374px){.stop .ph{--z:.56}.ph,.duo .ph{--z:.64}}
+@media(max-width:374px){.top .pill{padding-inline:11px;font-size:11.5px;letter-spacing:.04em}.stop .ph{--z:.56}.ph,.duo .ph{--z:.64}}
 @media(prefers-reduced-motion:no-preference){.pl-g{animation:fly 2.6s cubic-bezier(.2,.7,.2,1) both}@keyframes fly{from{transform:translate(-160px,70px);opacity:0}}.trail,.trail2{stroke-dasharray:1900;animation:draw 2.600s cubic-bezier(.2,.7,.2,1) both}@keyframes draw{from{stroke-dashoffset:1900}}.land{animation:land .35s cubic-bezier(.3,1.500,.6,1)}@keyframes land{from{transform:rotate(-14deg) scale(1.900);opacity:0}}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
