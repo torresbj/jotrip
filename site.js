@@ -1,4 +1,4 @@
-// Sample vote, sample settle-up and theme picker. Nothing here talks to a server.
+// Sample vote, sample settle-up, theme picker, and the Open app button.
 {
   const $ = (id) => document.getElementById(id);
 
@@ -40,6 +40,14 @@
       $('m-bal').textContent = done ? 'S$0' : `+S$${b.dataset.me}`;
     }
   });
+
+  // The web app lives at /app/ once this address is served from Cloudflare (travelapp docs/web.md,
+  // Setup step 4). Until then /app/ is a 404, so the button stays hidden instead of leading nowhere.
+  // After the move, drop this check and the "For iPhone" pill, and show the button in the HTML.
+  fetch('/app/', { method: 'HEAD', signal: AbortSignal.timeout(5000) }).then((r) => {
+    $('open-app').hidden = !r.ok;
+    $('for-iphone').hidden = r.ok;
+  }).catch(() => {});
 
   const themes = ['aqua', 'peri', 'gray', 'blue'];
   const setTheme = (t) => {
