@@ -1,4 +1,4 @@
-// Sample vote, sample settle-up, theme picker, and the Open app button.
+// Sample vote, sample settle-up, and the Open app button.
 {
   const $ = (id) => document.getElementById(id);
 
@@ -48,14 +48,4 @@
     $('open-app').hidden = !r.ok;
     $('get-app').hidden = r.ok;
   }).catch(() => {});
-
-  const themes = ['aqua', 'peri', 'gray', 'blue'];
-  const setTheme = (t) => {
-    if (!themes.includes(t)) t = 'aqua';
-    if (t === 'aqua') delete document.documentElement.dataset.palette;
-    else document.documentElement.dataset.palette = t;
-    document.querySelectorAll('[data-icon]').forEach((i) => { i.src = `assets/img/icon-${t}.webp`; });
-    document.querySelectorAll('[data-set]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.set === t)));
-  };
-  document.querySelectorAll('[data-set]').forEach((b) => b.addEventListener('click', () => setTheme(b.dataset.set)));
 }
